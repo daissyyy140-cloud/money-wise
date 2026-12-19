@@ -1,0 +1,16 @@
+MONEYWISE — CHROME QUICK START
+
+1. Extract the ZIP file (right-click it and choose Extract All).
+2. Open the extracted MoneyWise-Chrome folder.
+3. Double-click index.html. Google Chrome should open the app.
+4. If Windows opens another browser, right-click index.html > Open with > Google Chrome.
+
+No installation, account, internet connection, Node.js, or server is required.
+
+Your entries, goal, budget and theme are saved locally in this browser using
+localStorage. They do not get uploaded anywhere. Use the same extracted folder
+and Chrome profile to see your saved data again. Clearing Chrome site data or
+using a different browser/profile may remove or separate that data.
+
+To start with example entries, use the “Load sample data” button near the
+bottom of the dashboard. “Delete all data” clears the saved MoneyWise data.
